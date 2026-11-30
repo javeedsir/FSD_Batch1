@@ -1,0 +1,40 @@
+
+
+MongoDB server installation setup:
+
+Goto MongoDb website and download community server (msi /zip option)
+After successful download , in C-drive ProgramFiles/MongoDB folder will be generated which verify installation success.
+
+
+
+Open following folder in cmd  --->  C:/ProgramFiles/MongoDB/Server/9.0/bin  
+
+
+And run command -->  mongod  --version    (to verify mongoDB server install and env variable path set )
+
+
+
+Mongosh  client installation setup:
+
+Download mongosh zip file from website.
+
+Extract and copy folder into  C-drive/programfiles
+
+
+Open another command prompt and run --> mongosh --version (client) 
+
+
+
+
+
+Now 1st start MongoDB server using following path and command
+
+--> C:/ProgramFiles/MongoDB/Server/9.0/bin >  mongod     (enter it will run mongodb server)
+
+2nd start mongosh from any command prompt any location
+
+--> C:>  mongosh  (it will run client and connect with mongodb server)
+
+
+
+
