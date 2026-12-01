@@ -1,0 +1,70 @@
+Mongoose organizes its methods across Models, Queries, Documents, and Schemas to handle database connections, CRUD operations, and data validation.
+
+1. Connection & Setup Methods
+
+Used on the main mongoose instance to configure connections and models.
+• mongoose.connect(). Opens the default connection to a MongoDB database.
+• mongoose.createConnection(). Creates a separate, independent connection instance (useful for connecting to multiple databases).
+• mongoose.disconnect(). Closes all active Mongoose connections.
+• mongoose.model(). Compiles a schema into a usable Model class.
+• mongoose.Schema(). Defines the structure, data types, and validation rules for documents.
+
+2. Model Methods (CRUD & Aggregation)
+
+Called directly on a compiled Model (e.g., User.find()) to interact with collections.
+Create
+• Model.create(). Creates and saves one or more documents to the database.
+• Model.insertMany(). Validates and inserts an array of documents in a single batch operation.
+Read
+• Model.find(). Retrieves an array of all documents matching a filter.
+• Model.findOne(). Retrieves the first single document matching a filter.
+• Model.findById(). Finds a single document by its _id field.
+• Model.exists(). Returns the _id of the first matching document if one exists, or null otherwise.
+• Model.countDocuments(). Counts the number of documents matching a filter.
+• Model.distinct(). Returns an array of unique values for a specified field across matching documents.
+Update
+• Model.updateOne(). Updates the first document that matches a filter.
+• Model.updateMany(). Updates all documents that match a filter.
+• Model.replaceOne(). Replaces an entire existing document with a new one.
+• Model.findOneAndUpdate(). Finds a matching document, updates it, and returns the document.
+• Model.findByIdAndUpdate(). Finds a document by _id, updates it, and returns it.
+Delete
+• Model.deleteOne(). Deletes the first document that matches a filter.
+• Model.deleteMany(). Deletes all documents that match a filter.
+• Model.findOneAndDelete(). Finds a matching document, deletes it, and returns the deleted document.
+• Model.findByIdAndDelete(). Finds a document by _id, deletes it, and returns it.
+Aggregation & Bulk Operations
+• Model.aggregate(). Executes a multi-stage MongoDB aggregation pipeline.
+• Model.bulkWrite(). Sends multiple write operations (insert, update, delete) to the server in one command.
+• Model.watch(). Opens a change stream to listen for real-time data changes on the collection.
+
+3. Query Chaining Methods
+
+Model read/update/delete functions return a Query object, allowing you to chain helpers before executing with await or .exec():
+• .where() / .equals() / .gt() / .lt() / .in(). Builds complex filter conditions using a readable syntax.
+• .select(). Specifies which document fields to include or exclude.
+• .sort(). Sorts results in ascending or descending order.
+• .limit() / .skip(). Controls pagination by capping results and skipping initial documents.
+• .populate(). Automatically replaces specified _id paths with actual documents from other collections.
+• .lean(). Returns plain JavaScript objects instead of full Mongoose documents for faster read performance.
+• .exec(). Executes the query and returns a full JavaScript Promise.
+
+4. Document Instance Methods
+
+Called on an individual document retrieved from the database or instantiated via new Model().
+• doc.save(). Validates and writes changes made to a document instance back to MongoDB.
+• doc.validate(). Manually triggers schema validation rules on the document without saving.
+• doc.deleteOne(). Removes that specific document instance from the database.
+• doc.populate(). Populates referenced fields on an already-fetched document.
+• doc.toObject() / doc.toJSON(). Converts the Mongoose document into a standard JavaScript object or JSON representation.
+• doc.isModified(). Checks whether a specific field (or any field) has been altered since loading.
+
+5. Schema Methods (Middleware & Custom Helpers)
+
+Used when defining a Schema to attach custom logic and lifecycle hooks.
+• schema.pre() / schema.post(). Registers middleware hooks that run before or after events like save, validate, or find.
+• schema.method(). Adds custom instance methods callable on individual documents.
+• schema.static(). Adds custom static methods callable directly on the Model.
+• schema.virtual(). Defines computed properties (getters/setters) that are not persisted to MongoDB.
+• schema.index(). Defines single-field or compound database indexes for faster querying.
+• schema.plugin(). Applies reusable logic and hooks across multiple schemas.

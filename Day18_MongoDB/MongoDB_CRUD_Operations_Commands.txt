@@ -1,0 +1,91 @@
+test> use EmpDB
+EmpDB> db.createCollection('Employees')
+EmpDB> db.Employees.find();  // show all records
+EmpDB> db.Employees.insert({_id:101,ename:'javeed',salary:45000,doj:'2026-01-01'})
+EmpDB> db.Employees.updateOne();
+EmpDB> db.Employees.deleteOne();
+
+
+
+
+EmpDB> db.Employees.insert({_id:103 , ename:'smith',salary:66000,doj:'2026-03-27'});
+DeprecationWarning: Collection.insert() is deprecated. Use insertOne, insertMany, or bulkWrite.
+{ acknowledged: true, insertedIds: { '0': 103 } }
+EmpDB> db.Employees.find();
+[
+  {
+    _id: ObjectId('6b0d2701c142e17d500c1ce1'),
+    ename: 'javeed',
+    salary: 9000,
+    doj: '2026-01-01'
+  },
+  {
+    _id: ObjectId('6b0d273fc142e17d500c1ce2'),
+    id: 101,
+    ename: 'vedant',
+    salary: 45000,
+    doj: '2026-01-23'
+  },
+  { _id: 102, ename: 'payal', salary: 35000, doj: '2026-04-22' },
+  { _id: 103, ename: 'smith', salary: 66000, doj: '2026-03-27' }
+]
+EmpDB> db.Employees.updateOne({ename:'javeed'} , {$set:{salary:50000,doj:'2025-12-12'}})
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 0,
+  upsertedCount: 0
+}
+EmpDB> db.Employees.find();
+[
+  {
+    _id: ObjectId('6b0d2701c142e17d500c1ce1'),
+EmpDB>
+    salary: 50000,
+    doj: '2025-12-12'
+  },
+  {
+    _id: ObjectId('6b0d273fc142e17d500c1ce2'),
+    id: 101,
+    ename: 'vedant',
+    salary: 45000,
+    doj: '2026-01-23'
+  },
+  { _id: 102, ename: 'payal', salary: 35000, doj: '2026-04-22' },
+  { _id: 103, ename: 'smith', salary: 66000, doj: '2026-03-27' }
+]
+EmpDB> db.Employees.deleteOne({id:101})
+{ acknowledged: true, deletedCount: 1 }
+EmpDB> db.Employees.find();
+[
+  {
+    _id: ObjectId('6b0d2701c142e17d500c1ce1'),
+    ename: 'javeed',
+    salary: 50000,
+    doj: '2025-12-12'
+  },
+  { _id: 102, ename: 'payal', salary: 35000, doj: '2026-04-22' },
+  { _id: 103, ename: 'smith', salary: 66000, doj: '2026-03-27' }
+]
+EmpDB> db.Employees.deleteOne({ename:'javeed'})
+{ acknowledged: true, deletedCount: 1 }
+EmpDB> db.Employees.find();
+[
+  { _id: 102, ename: 'payal', salary: 35000, doj: '2026-04-22' },
+  { _id: 103, ename: 'smith', salary: 66000, doj: '2026-03-27' }
+]
+EmpDB> db.Employees.insertOne({_id:101,ename:'javeed',salary:45000,doj:'2026-09-22'})
+{ acknowledged: true, insertedId: 101 }
+EmpDB> db.Employees.insertOne({_id:104,ename:'ford',salary:35000,doj:'2026-04-11'})
+{ acknowledged: true, insertedId: 104 }
+EmpDB> db.Employees.insertOne({_id:105,ename:'adam',salary:15000,doj:'2026-06-19'})
+{ acknowledged: true, insertedId: 105 }
+EmpDB> db.Employees.find();
+[
+  { _id: 102, ename: 'payal', salary: 35000, doj: '2026-04-22' },
+  { _id: 103, ename: 'smith', salary: 66000, doj: '2026-03-27' },
+  { _id: 101, ename: 'javeed', salary: 45000, doj: '2026-09-22' },
+  { _id: 104, ename: 'ford', salary: 35000, doj: '2026-04-11' },
+  { _id: 105, ename: 'adam', salary: 15000, doj: '2026-06-19' }
+]
