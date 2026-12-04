@@ -1,0 +1,33 @@
+
+Scope Variables/Objects
+
+1.request
+2.session
+3.application / context
+
+
+xxx.setAttribute(key,value);  // key is alway string and value can be any type of object or data
+
+xxx.getAttribute(key) ---> value
+
+xxx.removeAttribute(key) --> remove/delete data from scope variable
+
+
+
+request scope variable:
+------------------------
+request object can be use to transfer data from one resource to another using Request Object and RequestDispatcher 
+Both resources should be directly connected to each other.
+request scope is limited to the same request.
+
+session scope variable:
+----------------------
+Whenever user login to any website session object created , and it exist until we dont logout.
+So session object is good option to store and retrieve user related data.
+session object scope is bigger than request object. It get deleted whenever user logout or close browser.
+
+
+application/context scope variable:
+--------------------------------------
+Whenever we launch/deploye our project , the application object will be created and data in application object will be store forever. It gets deleted only when we undeploy our project from server.
+Its scope is bigger than session object.
