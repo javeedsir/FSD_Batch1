@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    
+    
+    <bean id="emp"  class="com.upgrad.springxml.beans.Employee">
+    
+    	<property name="eid" value="101"></property>
+    	<property name="ename" value="Javeed"></property>
+    	<property name="salary" value="50000"></property>
+    	
+    	<property name="address" ref="a1"></property>
+    
+    </bean>
+    
+    
+    
+    <bean id="a1"  class="com.upgrad.springxml.beans.Address">
+    
+    	<constructor-arg name="city" value="Hyderabad"></constructor-arg>
+    	
+    
+    
+    
+    </bean>
+    
+    
+
+</beans>
