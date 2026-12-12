@@ -1,0 +1,25 @@
+
+
+HQL:
+---
+
+Hibernate Query Language
+
+Entity class:
+
+select property1 , property2 .... from EntityClass;
+
+
+Ex:  select  e.eid ,e.ename , e.salary   from  Employee e;
+
+
+
+
+
+
+Structural Query Language
+Table and columns
+
+select  column1, column2, ... from table_name;
+
+Ex: select eid , empname , salary from emp_table;
