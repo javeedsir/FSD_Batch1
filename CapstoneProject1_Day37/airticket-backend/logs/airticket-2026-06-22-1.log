@@ -1,0 +1,524 @@
+2026-06-22 20:56:54.259 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-06-22 20:56:54.330 [restartedMain] INFO  com.example.simplyfly.AirTicketBookingApplication - Starting AirTicketBookingApplication using Java 17.0.12 with PID 16488 (C:\Users\ASUS\Downloads\simplyfly\AirTicketBooking\AirTicketBooking\target\classes started by ASUS in C:\Users\ASUS\Downloads\simplyfly\AirTicketBooking\AirTicketBooking)
+2026-06-22 20:56:54.330 [restartedMain] DEBUG com.example.simplyfly.AirTicketBookingApplication - Running with Spring Boot v3.5.13, Spring v6.2.17
+2026-06-22 20:56:54.330 [restartedMain] INFO  com.example.simplyfly.AirTicketBookingApplication - The following 1 profile is active: "dev"
+2026-06-22 20:56:54.396 [restartedMain] INFO  org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-22 20:56:54.396 [restartedMain] INFO  org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-22 20:56:56.226 [restartedMain] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-22 20:56:56.403 [restartedMain] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 146 ms. Found 9 JPA repository interfaces.
+2026-06-22 20:56:58.244 [restartedMain] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 4142 (http)
+2026-06-22 20:56:58.277 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-4142"]
+2026-06-22 20:56:58.277 [restartedMain] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-22 20:56:58.293 [restartedMain] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.53]
+2026-06-22 20:56:58.407 [restartedMain] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-22 20:56:58.407 [restartedMain] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4006 ms
+2026-06-22 20:56:58.815 [restartedMain] INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-22 20:56:58.946 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.45.Final
+2026-06-22 20:56:59.046 [restartedMain] INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-06-22 20:56:59.652 [restartedMain] INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-22 20:56:59.740 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-22 20:57:00.165 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@23c7e583
+2026-06-22 20:57:00.171 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-22 20:57:00.562 [restartedMain] INFO  org.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.46
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-22 20:57:03.262 [restartedMain] INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-22 20:57:03.500 [restartedMain] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-22 20:57:04.675 [restartedMain] DEBUG com.example.simplyfly.config.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-06-22 20:57:04.734 [restartedMain] WARN  org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'adminController' defined in file [C:\Users\ASUS\Downloads\simplyfly\AirTicketBooking\AirTicketBooking\target\classes\com\example\simplyfly\controller\AdminController.class]: Failed to instantiate [com.example.simplyfly.controller.AdminController]: Constructor threw exception
+2026-06-22 20:57:04.734 [restartedMain] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-22 20:57:04.746 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-22 20:57:04.758 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-22 20:57:04.762 [restartedMain] INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2026-06-22 20:57:04.792 [restartedMain] INFO  org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-06-22 20:57:04.898 [restartedMain] ERROR org.springframework.boot.SpringApplication - Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'adminController' defined in file [C:\Users\ASUS\Downloads\simplyfly\AirTicketBooking\AirTicketBooking\target\classes\com\example\simplyfly\controller\AdminController.class]: Failed to instantiate [com.example.simplyfly.controller.AdminController]: Constructor threw exception
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateBean(AbstractAutowireCapableBeanFactory.java:1357) ~[spring-beans-6.2.17.jar:6.2.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1242) ~[spring-beans-6.2.17.jar:6.2.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569) ~[spring-beans-6.2.17.jar:6.2.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.17.jar:6.2.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.17.jar:6.2.17]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.17.jar:6.2.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.17.jar:6.2.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.17.jar:6.2.17]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1228) ~[spring-beans-6.2.17.jar:6.2.17]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1194) ~[spring-beans-6.2.17.jar:6.2.17]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1130) ~[spring-beans-6.2.17.jar:6.2.17]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:991) ~[spring-context-6.2.17.jar:6.2.17]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:628) ~[spring-context-6.2.17.jar:6.2.17]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.5.13.jar:3.5.13]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752) [spring-boot-3.5.13.jar:3.5.13]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439) [spring-boot-3.5.13.jar:3.5.13]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) [spring-boot-3.5.13.jar:3.5.13]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) [spring-boot-3.5.13.jar:3.5.13]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) [spring-boot-3.5.13.jar:3.5.13]
+	at com.example.simplyfly.AirTicketBookingApplication.main(AirTicketBookingApplication.java:10) [classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50) [spring-boot-devtools-3.5.13.jar:3.5.13]
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [com.example.simplyfly.controller.AdminController]: Constructor threw exception
+	at org.springframework.beans.BeanUtils.instantiateClass(BeanUtils.java:223) ~[spring-beans-6.2.17.jar:6.2.17]
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:123) ~[spring-beans-6.2.17.jar:6.2.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateBean(AbstractAutowireCapableBeanFactory.java:1351) ~[spring-beans-6.2.17.jar:6.2.17]
+	... 24 more
+Caused by: java.lang.Error: Unresolved compilation problems: 
+	The method getPaymentStatus() is undefined for the type Payment
+	The method mapToDouble(ToDoubleFunction<? super Payment>) in the type Stream<Payment> is not applicable for the arguments (Payment::getAmount)
+	The type Payment does not define getAmount(Payment) that is applicable here
+	The method getStatus() is undefined for the type RoleRequest
+	The method getBookingDate() is undefined for the type Booking
+	The method getBookingDate() is undefined for the type Booking
+	The method getBookingDate() is undefined for the type Booking
+	The method getPaymentStatus() is undefined for the type Payment
+	The method getPaymentDate() is undefined for the type Payment
+	The method getPaymentDate() is undefined for the type Payment
+	The method getPaymentDate() is undefined for the type Payment
+	The method mapToDouble(ToDoubleFunction<? super Payment>) in the type Stream<Payment> is not applicable for the arguments (Payment::getAmount)
+	The type Payment does not define getAmount(Payment) that is applicable here
+	The method getFlight() is undefined for the type Booking
+	The method getFlight() is undefined for the type Booking
+	The method getFlight() is undefined for the type Booking
+	The method getFlight() is undefined for the type Booking
+	The method getNumberOfSeats() is undefined for the type Booking
+	The method getTotalAmount() is undefined for the type Booking
+	The method getBookingDate() is undefined for the type Booking
+	The method getBookingDate() is undefined for the type Booking
+	The method getBookingId() is undefined for the type Booking
+	The method getUser() is undefined for the type Booking
+	The method getUser() is undefined for the type Booking
+	The method getFlight() is undefined for the type Booking
+	The method getFlight() is undefined for the type Booking
+	The method getTotalAmount() is undefined for the type Booking
+	The method getStatus() is undefined for the type Booking
+	The method getBookingDate() is undefined for the type Booking
+	The method getBookingDate() is undefined for the type Booking
+	The method getBookingDate() is undefined for the type Booking
+	The method getBookingId() is undefined for the type Booking
+	The method getUser() is undefined for the type Booking
+	The method getUser() is undefined for the type Booking
+	The method getStatus() is undefined for the type Booking
+	The method getBookingDate() is undefined for the type Booking
+	The method getStatus() is undefined for the type Booking
+	The method getNumberOfSeats() is undefined for the type Booking
+
+	at com.example.simplyfly.controller.AdminController.<init>(AdminController.java:49) ~[classes/:?]
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480) ~[?:?]
+	at org.springframework.beans.BeanUtils.instantiateClass(BeanUtils.java:197) ~[spring-beans-6.2.17.jar:6.2.17]
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:123) ~[spring-beans-6.2.17.jar:6.2.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateBean(AbstractAutowireCapableBeanFactory.java:1351) ~[spring-beans-6.2.17.jar:6.2.17]
+	... 24 more
+2026-06-22 20:59:44.908 [main] INFO  org.springframework.test.context.support.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.simplyfly.AirTicketBookingApplicationTests]: AirTicketBookingApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-22 20:59:45.710 [main] INFO  org.springframework.boot.test.context.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.simplyfly.AirTicketBookingApplication for test class com.example.simplyfly.AirTicketBookingApplicationTests
+2026-06-22 20:59:46.523 [main] INFO  org.springframework.boot.devtools.restart.RestartApplicationListener - Restart disabled due to context in which it is running
+2026-06-22 20:59:48.140 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-06-22 20:59:48.653 [main] INFO  com.example.simplyfly.AirTicketBookingApplicationTests - Starting AirTicketBookingApplicationTests using Java 17.0.12 with PID 21568 (started by ASUS in C:\Users\ASUS\Downloads\simplyfly\AirTicketBooking\AirTicketBooking)
+2026-06-22 20:59:48.685 [main] DEBUG com.example.simplyfly.AirTicketBookingApplicationTests - Running with Spring Boot v3.5.13, Spring v6.2.17
+2026-06-22 20:59:48.701 [main] INFO  com.example.simplyfly.AirTicketBookingApplicationTests - The following 1 profile is active: "dev"
+2026-06-22 20:59:48.943 [main] DEBUG org.springframework.web.context.support.GenericWebApplicationContext - Refreshing org.springframework.web.context.support.GenericWebApplicationContext@3275a47f
+2026-06-22 20:59:57.370 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-22 20:59:57.877 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 372 ms. Found 9 JPA repository interfaces.
+2026-06-22 21:00:03.577 [main] INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-22 21:00:03.799 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.45.Final
+2026-06-22 21:00:03.941 [main] INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-06-22 21:00:05.997 [main] INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-22 21:00:06.250 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-22 21:00:07.042 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6c48fd13
+2026-06-22 21:00:07.047 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-22 21:00:07.329 [main] INFO  org.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.46
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-22 21:00:11.321 [main] INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-22 21:00:11.938 [main] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-22 21:00:14.261 [main] INFO  org.springframework.data.jpa.repository.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-22 21:00:18.809 [main] WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-22 21:00:19.674 [main] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping - 69 mappings in 'requestMappingHandlerMapping'
+2026-06-22 21:00:20.677 [main] DEBUG org.springframework.web.servlet.handler.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**, /swagger-ui/**, /swagger-ui/*swagger-initializer.js, /webjars/*swagger-ui/**, /webjars/*swagger-ui/*swagger-initializer.js, /webjars/*swagger-ui/5.32.0/*swagger-initializer.js] in 'resourceHandlerMapping'
+2026-06-22 21:00:20.757 [main] INFO  org.springframework.security.config.annotation.authentication.configuration.InitializeAuthenticationProviderBeanManagerConfigurer$InitializeAuthenticationProviderManagerConfigurer - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-06-22 21:00:20.757 [main] WARN  org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-06-22 21:00:21.937 [main] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-06-22 21:00:22.161 [main] DEBUG org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-06-22 21:00:22.725 [main] INFO  com.example.simplyfly.AirTicketBookingApplicationTests - Started AirTicketBookingApplicationTests in 36.242 seconds (process running for 43.932)
+2026-06-22 21:00:33.778 [main] INFO  com.example.simplyfly.service.BookingService - === CANCEL BOOKING ===
+2026-06-22 21:00:33.782 [main] INFO  com.example.simplyfly.service.BookingService - User: wrong_user, Booking ID: 1
+2026-06-22 21:00:33.929 [main] DEBUG com.example.simplyfly.service.BookingService - Booking status before cancel: null
+2026-06-22 21:00:34.338 [main] INFO  com.example.simplyfly.service.BookingService - === CANCEL BOOKING ===
+2026-06-22 21:00:34.338 [main] INFO  com.example.simplyfly.service.BookingService - User: test, Booking ID: 1
+2026-06-22 21:00:34.340 [main] DEBUG com.example.simplyfly.service.BookingService - Booking status before cancel: PENDING
+2026-06-22 21:00:34.342 [main] INFO  com.example.simplyfly.service.BookingService - Booking 1 cancelled successfully by user: test
+2026-06-22 21:00:35.062 [main] INFO  com.example.simplyfly.service.BookingService - === BOOKING REQUEST STARTED ===
+2026-06-22 21:00:35.064 [main] INFO  com.example.simplyfly.service.BookingService - User: test, Flight ID: 1, Trip Type: null
+2026-06-22 21:00:35.072 [main] DEBUG com.example.simplyfly.service.BookingService - User found: test
+2026-06-22 21:00:35.076 [main] DEBUG com.example.simplyfly.service.BookingService - Flight found: Indigo (6E101)
+2026-06-22 21:00:35.084 [main] INFO  com.example.simplyfly.service.BookingService - 1 seats booked successfully for flight: Indigo
+2026-06-22 21:00:35.602 [main] INFO  com.example.simplyfly.service.BookingService - Booking created successfully with ID: 0, Total Amount: ?1000.0
+2026-06-22 21:00:35.765 [main] INFO  com.example.simplyfly.service.BookingService - === BOOKING REQUEST STARTED ===
+2026-06-22 21:00:35.768 [main] INFO  com.example.simplyfly.service.BookingService - User: test, Flight ID: 1, Trip Type: null
+2026-06-22 21:00:35.769 [main] DEBUG com.example.simplyfly.service.BookingService - User found: test
+2026-06-22 21:00:35.771 [main] DEBUG com.example.simplyfly.service.BookingService - Flight found: null (null)
+2026-06-22 21:00:35.915 [main] INFO  com.example.simplyfly.service.BookingService - === BOOKING REQUEST STARTED ===
+2026-06-22 21:00:35.915 [main] INFO  com.example.simplyfly.service.BookingService - User: test, Flight ID: 1, Trip Type: null
+2026-06-22 21:00:35.915 [main] DEBUG com.example.simplyfly.service.BookingService - User found: test
+2026-06-22 21:00:35.933 [main] DEBUG com.example.simplyfly.service.BookingService - Flight found: null (null)
+2026-06-22 21:00:36.095 [main] INFO  com.example.simplyfly.service.BookingService - === BOOKING REQUEST STARTED ===
+2026-06-22 21:00:36.095 [main] INFO  com.example.simplyfly.service.BookingService - User: test, Flight ID: 1, Trip Type: null
+2026-06-22 21:00:36.131 [main] DEBUG com.example.simplyfly.service.BookingService - User found: test
+2026-06-22 21:00:36.131 [main] DEBUG com.example.simplyfly.service.BookingService - Flight found: null (null)
+2026-06-22 21:00:36.262 [main] INFO  com.example.simplyfly.service.BookingService - === BOOKING REQUEST STARTED ===
+2026-06-22 21:00:36.262 [main] INFO  com.example.simplyfly.service.BookingService - User: test, Flight ID: 1, Trip Type: ROUND_TRIP
+2026-06-22 21:00:36.263 [main] DEBUG com.example.simplyfly.service.BookingService - User found: test
+2026-06-22 21:00:36.268 [main] DEBUG com.example.simplyfly.service.BookingService - Flight found: Indigo (6E101)
+2026-06-22 21:00:36.272 [main] INFO  com.example.simplyfly.service.BookingService - 1 seats booked successfully for flight: Indigo
+2026-06-22 21:00:36.277 [main] INFO  com.example.simplyfly.service.BookingService - Booking created successfully with ID: 0, Total Amount: ?950.0
+2026-06-22 21:00:40.603 [SpringApplicationShutdownHook] DEBUG org.springframework.web.context.support.GenericWebApplicationContext - Closing org.springframework.web.context.support.GenericWebApplicationContext@3275a47f, started on Mon Jun 22 20:59:48 IST 2026
+2026-06-22 21:00:40.908 [SpringApplicationShutdownHook] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-22 21:00:42.735 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-22 21:00:42.925 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-22 21:01:21.406 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-06-22 21:01:21.472 [restartedMain] INFO  com.example.simplyfly.AirTicketBookingApplication - Starting AirTicketBookingApplication using Java 17.0.12 with PID 4016 (C:\Users\ASUS\Downloads\simplyfly\AirTicketBooking\AirTicketBooking\target\classes started by ASUS in C:\Users\ASUS\Downloads\simplyfly\AirTicketBooking\AirTicketBooking)
+2026-06-22 21:01:21.472 [restartedMain] DEBUG com.example.simplyfly.AirTicketBookingApplication - Running with Spring Boot v3.5.13, Spring v6.2.17
+2026-06-22 21:01:21.482 [restartedMain] INFO  com.example.simplyfly.AirTicketBookingApplication - The following 1 profile is active: "dev"
+2026-06-22 21:01:21.531 [restartedMain] INFO  org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-22 21:01:21.531 [restartedMain] INFO  org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-22 21:01:23.307 [restartedMain] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-22 21:01:23.591 [restartedMain] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 241 ms. Found 9 JPA repository interfaces.
+2026-06-22 21:01:25.440 [restartedMain] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 4142 (http)
+2026-06-22 21:01:25.493 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-4142"]
+2026-06-22 21:01:25.499 [restartedMain] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-22 21:01:25.500 [restartedMain] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.53]
+2026-06-22 21:01:25.650 [restartedMain] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-22 21:01:25.664 [restartedMain] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4119 ms
+2026-06-22 21:01:26.109 [restartedMain] INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-22 21:01:26.256 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.45.Final
+2026-06-22 21:01:26.372 [restartedMain] INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-06-22 21:01:27.208 [restartedMain] INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-22 21:01:27.282 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-22 21:01:27.714 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7e1a180
+2026-06-22 21:01:27.714 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-22 21:01:27.997 [restartedMain] INFO  org.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.46
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-22 21:01:31.808 [restartedMain] INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-22 21:01:32.112 [restartedMain] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-22 21:01:32.927 [restartedMain] DEBUG com.example.simplyfly.config.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-06-22 21:01:33.502 [restartedMain] INFO  org.springframework.data.jpa.repository.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-22 21:01:35.134 [restartedMain] WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-22 21:01:35.527 [restartedMain] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping - 69 mappings in 'requestMappingHandlerMapping'
+2026-06-22 21:01:35.834 [restartedMain] DEBUG org.springframework.web.servlet.handler.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**, /swagger-ui/**, /swagger-ui/*swagger-initializer.js, /webjars/*swagger-ui/**, /webjars/*swagger-ui/*swagger-initializer.js, /webjars/*swagger-ui/5.32.0/*swagger-initializer.js] in 'resourceHandlerMapping'
+2026-06-22 21:01:35.907 [restartedMain] INFO  org.springframework.security.config.annotation.authentication.configuration.InitializeAuthenticationProviderBeanManagerConfigurer$InitializeAuthenticationProviderManagerConfigurer - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-06-22 21:01:35.907 [restartedMain] WARN  org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-06-22 21:01:36.571 [restartedMain] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-06-22 21:01:36.713 [restartedMain] DEBUG org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-06-22 21:01:37.243 [restartedMain] INFO  org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-06-22 21:01:37.308 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-4142"]
+2026-06-22 21:01:37.366 [restartedMain] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 4142 (http) with context path '/'
+2026-06-22 21:01:37.394 [restartedMain] INFO  com.example.simplyfly.AirTicketBookingApplication - Started AirTicketBookingApplication in 16.612 seconds (process running for 17.898)
+2026-06-22 21:01:55.212 [http-nio-4142-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-22 21:01:55.212 [http-nio-4142-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-22 21:01:55.215 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2026-06-22 21:01:55.215 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2026-06-22 21:01:55.215 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.DispatcherServlet - Detected FixedThemeResolver
+2026-06-22 21:01:55.215 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@335f99a2
+2026-06-22 21:01:55.215 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@6251d230
+2026-06-22 21:01:55.223 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-06-22 21:01:55.239 [http-nio-4142-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 24 ms
+2026-06-22 21:01:55.320 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.DispatcherServlet - GET "/swagger-ui/index.html", parameters={}
+2026-06-22 21:01:55.347 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.handler.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/swagger-ui/5.32.0/]]
+2026-06-22 21:01:55.440 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 200 OK
+2026-06-22 21:01:55.507 [http-nio-4142-exec-6] DEBUG org.springframework.web.servlet.DispatcherServlet - GET "/swagger-ui/swagger-initializer.js", parameters={}
+2026-06-22 21:01:55.512 [http-nio-4142-exec-4] DEBUG org.springframework.web.servlet.DispatcherServlet - GET "/swagger-ui/swagger-ui-standalone-preset.js", parameters={}
+2026-06-22 21:01:55.516 [http-nio-4142-exec-3] DEBUG org.springframework.web.servlet.DispatcherServlet - GET "/swagger-ui/index.css", parameters={}
+2026-06-22 21:01:55.524 [http-nio-4142-exec-2] DEBUG org.springframework.web.servlet.DispatcherServlet - GET "/swagger-ui/swagger-ui.css", parameters={}
+2026-06-22 21:01:55.524 [http-nio-4142-exec-6] DEBUG org.springframework.web.servlet.handler.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/swagger-ui/5.32.0/]]
+2026-06-22 21:01:55.518 [http-nio-4142-exec-5] DEBUG org.springframework.web.servlet.DispatcherServlet - GET "/swagger-ui/swagger-ui-bundle.js", parameters={}
+2026-06-22 21:01:55.529 [http-nio-4142-exec-3] DEBUG org.springframework.web.servlet.handler.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/swagger-ui/5.32.0/]]
+2026-06-22 21:01:55.524 [http-nio-4142-exec-4] DEBUG org.springframework.web.servlet.handler.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/swagger-ui/5.32.0/]]
+2026-06-22 21:01:55.529 [http-nio-4142-exec-2] DEBUG org.springframework.web.servlet.handler.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/swagger-ui/5.32.0/]]
+2026-06-22 21:01:55.540 [http-nio-4142-exec-5] DEBUG org.springframework.web.servlet.handler.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/swagger-ui/5.32.0/]]
+2026-06-22 21:01:55.575 [http-nio-4142-exec-3] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 200 OK
+2026-06-22 21:01:55.614 [http-nio-4142-exec-2] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 200 OK
+2026-06-22 21:01:55.647 [http-nio-4142-exec-4] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 200 OK
+2026-06-22 21:01:55.752 [http-nio-4142-exec-6] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 200 OK
+2026-06-22 21:01:55.768 [http-nio-4142-exec-5] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 200 OK
+2026-06-22 21:01:55.915 [http-nio-4142-exec-7] DEBUG org.springframework.web.servlet.DispatcherServlet - GET "/v3/api-docs/swagger-config", parameters={}
+2026-06-22 21:01:55.923 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.DispatcherServlet - GET "/swagger-ui/favicon-32x32.png", parameters={}
+2026-06-22 21:01:55.923 [http-nio-4142-exec-7] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping - Mapped to org.springdoc.webmvc.ui.SwaggerConfigResource#openapiJson(HttpServletRequest)
+2026-06-22 21:01:55.932 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.handler.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/swagger-ui/5.32.0/]]
+2026-06-22 21:01:55.980 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 200 OK
+2026-06-22 21:01:55.997 [http-nio-4142-exec-7] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor - Using 'application/json', given [*/*] and supported [application/json]
+2026-06-22 21:01:56.038 [http-nio-4142-exec-7] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor - Writing [{configUrl=/v3/api-docs/swagger-config, oauth2RedirectUrl=http://localhost:4142/swagger-ui/oauth2-re (truncated)...]
+2026-06-22 21:01:56.054 [http-nio-4142-exec-7] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 200 OK
+2026-06-22 21:01:56.062 [http-nio-4142-exec-9] DEBUG org.springframework.web.servlet.DispatcherServlet - GET "/v3/api-docs", parameters={}
+2026-06-22 21:01:56.062 [http-nio-4142-exec-9] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping - Mapped to org.springdoc.webmvc.api.OpenApiWebMvcResource#openapiJson(HttpServletRequest, String, Locale)
+2026-06-22 21:01:57.266 [http-nio-4142-exec-9] INFO  org.springdoc.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 1179 ms
+2026-06-22 21:01:57.333 [http-nio-4142-exec-9] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, */*] and supported [application/json]
+2026-06-22 21:01:57.339 [http-nio-4142-exec-9] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor - Writing [{123, 34, 111, 112, 101, 110, 97, 112, 105, 34, 58, 34, 51, 46, 49, 46, 48, 34, 44, 34, 105, 110, 10 (truncated)...]
+2026-06-22 21:01:57.339 [http-nio-4142-exec-9] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 200 OK
+2026-06-22 21:07:50.837 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.DispatcherServlet - POST "/auth/register", parameters={}
+2026-06-22 21:07:50.841 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping - Mapped to com.example.simplyfly.controller.AuthController#register(RegisterRequest)
+2026-06-22 21:07:50.861 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [RegisterRequest(name=Kavi, username=kavi, password=12345, email=kavi@gmail.com, phoneNumber=98765432 (truncated)...]
+2026-06-22 21:07:51.245 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-06-22 21:07:51.245 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Writing [com.example.simplyfly.model.User@355dc00a]
+2026-06-22 21:07:51.245 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 201 CREATED
+2026-06-22 21:09:03.379 [http-nio-4142-exec-9] DEBUG org.springframework.web.servlet.DispatcherServlet - POST "/auth/login", parameters={}
+2026-06-22 21:09:03.379 [http-nio-4142-exec-9] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping - Mapped to com.example.simplyfly.controller.AuthController#login(LoginRequest)
+2026-06-22 21:09:03.383 [http-nio-4142-exec-9] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [com.example.simplyfly.dto.request.LoginRequest@4dcb0986]
+2026-06-22 21:09:03.810 [http-nio-4142-exec-9] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-06-22 21:09:03.811 [http-nio-4142-exec-9] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Writing [{username=kavi, token=eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiVVNFUiIsInN1YiI6ImthdmkiLCJpYXQiOjE3ODIxNDI3N (truncated)...]
+2026-06-22 21:09:03.812 [http-nio-4142-exec-9] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 200 OK
+2026-06-22 21:12:04.912 [http-nio-4142-exec-1] ERROR org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/].[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception
+io.jsonwebtoken.io.DecodingException: Illegal base64url character: ' '
+	at io.jsonwebtoken.io.Base64.ctoi(Base64.java:221) ~[jjwt-api-0.11.5.jar:0.11.5]
+	at io.jsonwebtoken.io.Base64.decodeFast(Base64.java:270) ~[jjwt-api-0.11.5.jar:0.11.5]
+	at io.jsonwebtoken.io.Base64Decoder.decode(Base64Decoder.java:36) ~[jjwt-api-0.11.5.jar:0.11.5]
+	at io.jsonwebtoken.io.Base64Decoder.decode(Base64Decoder.java:23) ~[jjwt-api-0.11.5.jar:0.11.5]
+	at io.jsonwebtoken.io.ExceptionPropagatingDecoder.decode(ExceptionPropagatingDecoder.java:36) ~[jjwt-api-0.11.5.jar:0.11.5]
+	at io.jsonwebtoken.impl.DefaultJwtParser.parse(DefaultJwtParser.java:288) ~[jjwt-impl-0.11.5.jar:0.11.5]
+	at io.jsonwebtoken.impl.DefaultJwtParser.parse(DefaultJwtParser.java:529) ~[jjwt-impl-0.11.5.jar:0.11.5]
+	at io.jsonwebtoken.impl.DefaultJwtParser.parseClaimsJws(DefaultJwtParser.java:589) ~[jjwt-impl-0.11.5.jar:0.11.5]
+	at io.jsonwebtoken.impl.ImmutableJwtParser.parseClaimsJws(ImmutableJwtParser.java:173) ~[jjwt-impl-0.11.5.jar:0.11.5]
+	at com.example.simplyfly.config.JwtService.extractAllClaims(JwtService.java:62) ~[classes/:?]
+	at com.example.simplyfly.config.JwtService.extractClaim(JwtService.java:55) ~[classes/:?]
+	at com.example.simplyfly.config.JwtService.extractUsername(JwtService.java:47) ~[classes/:?]
+	at com.example.simplyfly.config.JwtAuthFilter.doFilterInternal(JwtAuthFilter.java:60) ~[classes/:?]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.17.jar:6.2.17]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.5.9.jar:6.5.9]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107) ~[spring-security-web-6.5.9.jar:6.5.9]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93) ~[spring-security-web-6.5.9.jar:6.5.9]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.5.9.jar:6.5.9]
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91) ~[spring-web-6.2.17.jar:6.2.17]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.17.jar:6.2.17]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.5.9.jar:6.5.9]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-6.5.9.jar:6.5.9]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-6.5.9.jar:6.5.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.17.jar:6.2.17]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.5.9.jar:6.5.9]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-6.5.9.jar:6.5.9]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-6.5.9.jar:6.5.9]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.5.9.jar:6.5.9]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-6.5.9.jar:6.5.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.17.jar:6.2.17]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.5.9.jar:6.5.9]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-6.5.9.jar:6.5.9]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.17.jar:6.2.17]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.5.9.jar:6.5.9]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233) ~[spring-security-web-6.5.9.jar:6.5.9]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191) ~[spring-security-web-6.5.9.jar:6.5.9]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.2.17.jar:6.2.17]
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52) ~[spring-web-6.2.17.jar:6.2.17]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.2.17.jar:6.2.17]
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74) ~[spring-web-6.2.17.jar:6.2.17]
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:319) ~[spring-security-config-6.5.9.jar:6.5.9]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.2.17.jar:6.2.17]
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$4(HandlerMappingIntrospector.java:267) ~[spring-webmvc-6.2.17.jar:6.2.17]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.2.17.jar:6.2.17]
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74) ~[spring-web-6.2.17.jar:6.2.17]
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:240) ~[spring-security-config-6.5.9.jar:6.5.9]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:362) ~[spring-web-6.2.17.jar:6.2.17]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:278) ~[spring-web-6.2.17.jar:6.2.17]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.53.jar:10.1.53]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.53.jar:10.1.53]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.17.jar:6.2.17]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.17.jar:6.2.17]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.53.jar:10.1.53]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.53.jar:10.1.53]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.17.jar:6.2.17]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.17.jar:6.2.17]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.53.jar:10.1.53]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.53.jar:10.1.53]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.17.jar:6.2.17]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.17.jar:6.2.17]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.53.jar:10.1.53]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.53.jar:10.1.53]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) [tomcat-embed-core-10.1.53.jar:10.1.53]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88) [tomcat-embed-core-10.1.53.jar:10.1.53]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) [tomcat-embed-core-10.1.53.jar:10.1.53]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) [tomcat-embed-core-10.1.53.jar:10.1.53]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) [tomcat-embed-core-10.1.53.jar:10.1.53]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) [tomcat-embed-core-10.1.53.jar:10.1.53]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342) [tomcat-embed-core-10.1.53.jar:10.1.53]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399) [tomcat-embed-core-10.1.53.jar:10.1.53]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) [tomcat-embed-core-10.1.53.jar:10.1.53]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) [tomcat-embed-core-10.1.53.jar:10.1.53]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1775) [tomcat-embed-core-10.1.53.jar:10.1.53]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) [tomcat-embed-core-10.1.53.jar:10.1.53]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973) [tomcat-embed-core-10.1.53.jar:10.1.53]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491) [tomcat-embed-core-10.1.53.jar:10.1.53]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) [tomcat-embed-core-10.1.53.jar:10.1.53]
+	at java.base/java.lang.Thread.run(Thread.java:842) [?:?]
+2026-06-22 21:14:15.279 [http-nio-4142-exec-2] DEBUG org.springframework.web.servlet.DispatcherServlet - POST "/auth/register", parameters={}
+2026-06-22 21:14:15.279 [http-nio-4142-exec-2] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping - Mapped to com.example.simplyfly.controller.AuthController#register(RegisterRequest)
+2026-06-22 21:14:15.279 [http-nio-4142-exec-2] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [RegisterRequest(name=Admin, username=admin, password=admin123, email=admin@gmail.com, phoneNumber=98 (truncated)...]
+2026-06-22 21:14:15.522 [http-nio-4142-exec-2] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-06-22 21:14:15.525 [http-nio-4142-exec-2] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Writing [com.example.simplyfly.model.User@65651c5]
+2026-06-22 21:14:15.527 [http-nio-4142-exec-2] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 201 CREATED
+2026-06-22 21:16:04.205 [http-nio-4142-exec-6] DEBUG org.springframework.web.servlet.DispatcherServlet - POST "/auth/register/admin", parameters={}
+2026-06-22 21:16:04.209 [http-nio-4142-exec-6] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping - Mapped to com.example.simplyfly.controller.AuthController#registerAdmin(RegisterRequest)
+2026-06-22 21:16:04.209 [http-nio-4142-exec-6] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [RegisterRequest(name=Admin, username=admin, password=admin123, email=admin@gmail.com, phoneNumber=98 (truncated)...]
+2026-06-22 21:16:04.422 [http-nio-4142-exec-6] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-06-22 21:16:04.422 [http-nio-4142-exec-6] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Writing [com.example.simplyfly.model.User@312d972f]
+2026-06-22 21:16:04.422 [http-nio-4142-exec-6] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 201 CREATED
+2026-06-22 21:18:35.112 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.DispatcherServlet - POST "/auth/login", parameters={}
+2026-06-22 21:18:35.112 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping - Mapped to com.example.simplyfly.controller.AuthController#login(LoginRequest)
+2026-06-22 21:18:35.117 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [com.example.simplyfly.dto.request.LoginRequest@4aaae801]
+2026-06-22 21:18:35.160 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver - Using @ExceptionHandler com.example.simplyfly.exception.GlobalExceptionHandler#handleAll(Exception)
+2026-06-22 21:18:35.163 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-06-22 21:18:35.163 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Writing [{time=2026-06-22T21:18:35.163531, message=Query did not return a unique result: 2 results were retur (truncated)...]
+2026-06-22 21:18:35.163 [http-nio-4142-exec-8] WARN  org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver - Resolved [org.springframework.dao.IncorrectResultSizeDataAccessException: Query did not return a unique result: 2 results were returned]
+2026-06-22 21:18:35.163 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 500 INTERNAL_SERVER_ERROR
+2026-06-22 21:19:06.845 [SpringApplicationShutdownHook] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-22 21:19:07.092 [tomcat-shutdown] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-06-22 21:19:07.107 [SpringApplicationShutdownHook] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-22 21:19:07.117 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-22 21:19:07.131 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-22 21:19:52.326 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-06-22 21:19:52.489 [restartedMain] INFO  com.example.simplyfly.AirTicketBookingApplication - Starting AirTicketBookingApplication using Java 17.0.12 with PID 19504 (C:\Users\ASUS\Downloads\simplyfly\AirTicketBooking\AirTicketBooking\target\classes started by ASUS in C:\Users\ASUS\Downloads\simplyfly\AirTicketBooking\AirTicketBooking)
+2026-06-22 21:19:52.496 [restartedMain] DEBUG com.example.simplyfly.AirTicketBookingApplication - Running with Spring Boot v3.5.13, Spring v6.2.17
+2026-06-22 21:19:52.499 [restartedMain] INFO  com.example.simplyfly.AirTicketBookingApplication - The following 1 profile is active: "dev"
+2026-06-22 21:19:52.557 [restartedMain] INFO  org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-22 21:19:52.558 [restartedMain] INFO  org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-22 21:19:54.132 [restartedMain] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-22 21:19:54.304 [restartedMain] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 152 ms. Found 9 JPA repository interfaces.
+2026-06-22 21:19:55.569 [restartedMain] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 4142 (http)
+2026-06-22 21:19:55.593 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-4142"]
+2026-06-22 21:19:55.597 [restartedMain] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-22 21:19:55.600 [restartedMain] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.53]
+2026-06-22 21:19:55.699 [restartedMain] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-22 21:19:55.715 [restartedMain] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3140 ms
+2026-06-22 21:19:56.032 [restartedMain] INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-22 21:19:56.134 [restartedMain] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.45.Final
+2026-06-22 21:19:56.220 [restartedMain] INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-06-22 21:19:56.759 [restartedMain] INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-22 21:19:56.822 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-22 21:19:57.152 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4c9f48b
+2026-06-22 21:19:57.152 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-22 21:19:57.339 [restartedMain] INFO  org.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.46
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-22 21:19:59.562 [restartedMain] INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-22 21:19:59.775 [restartedMain] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-22 21:20:00.410 [restartedMain] DEBUG com.example.simplyfly.config.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-06-22 21:20:00.978 [restartedMain] INFO  org.springframework.data.jpa.repository.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-22 21:20:02.405 [restartedMain] WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-22 21:20:02.954 [restartedMain] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping - 69 mappings in 'requestMappingHandlerMapping'
+2026-06-22 21:20:03.232 [restartedMain] DEBUG org.springframework.web.servlet.handler.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**, /swagger-ui/**, /swagger-ui/*swagger-initializer.js, /webjars/*swagger-ui/**, /webjars/*swagger-ui/*swagger-initializer.js, /webjars/*swagger-ui/5.32.0/*swagger-initializer.js] in 'resourceHandlerMapping'
+2026-06-22 21:20:03.279 [restartedMain] INFO  org.springframework.security.config.annotation.authentication.configuration.InitializeAuthenticationProviderBeanManagerConfigurer$InitializeAuthenticationProviderManagerConfigurer - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+2026-06-22 21:20:03.279 [restartedMain] WARN  org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-06-22 21:20:03.736 [restartedMain] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-06-22 21:20:03.853 [restartedMain] DEBUG org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-06-22 21:20:04.197 [restartedMain] INFO  org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2026-06-22 21:20:04.241 [restartedMain] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-4142"]
+2026-06-22 21:20:04.281 [restartedMain] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 4142 (http) with context path '/'
+2026-06-22 21:20:04.300 [restartedMain] INFO  com.example.simplyfly.AirTicketBookingApplication - Started AirTicketBookingApplication in 12.536 seconds (process running for 13.767)
+2026-06-22 21:21:27.139 [http-nio-4142-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-22 21:21:27.139 [http-nio-4142-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-22 21:21:27.139 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.DispatcherServlet - Detected StandardServletMultipartResolver
+2026-06-22 21:21:27.139 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.DispatcherServlet - Detected AcceptHeaderLocaleResolver
+2026-06-22 21:21:27.147 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.DispatcherServlet - Detected FixedThemeResolver
+2026-06-22 21:21:27.147 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@1b6dfec5
+2026-06-22 21:21:27.151 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.DispatcherServlet - Detected org.springframework.web.servlet.support.SessionFlashMapManager@6864f978
+2026-06-22 21:21:27.152 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.DispatcherServlet - enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-06-22 21:21:27.152 [http-nio-4142-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 13 ms
+2026-06-22 21:21:27.212 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.DispatcherServlet - GET "/swagger-ui/index.html", parameters={}
+2026-06-22 21:21:27.219 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.handler.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/swagger-ui/5.32.0/]]
+2026-06-22 21:21:27.275 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 200 OK
+2026-06-22 21:21:27.304 [http-nio-4142-exec-2] DEBUG org.springframework.web.servlet.DispatcherServlet - GET "/swagger-ui/index.css", parameters={}
+2026-06-22 21:21:27.304 [http-nio-4142-exec-4] DEBUG org.springframework.web.servlet.DispatcherServlet - GET "/swagger-ui/swagger-ui-bundle.js", parameters={}
+2026-06-22 21:21:27.304 [http-nio-4142-exec-5] DEBUG org.springframework.web.servlet.DispatcherServlet - GET "/swagger-ui/swagger-ui-standalone-preset.js", parameters={}
+2026-06-22 21:21:27.304 [http-nio-4142-exec-3] DEBUG org.springframework.web.servlet.DispatcherServlet - GET "/swagger-ui/swagger-ui.css", parameters={}
+2026-06-22 21:21:27.307 [http-nio-4142-exec-5] DEBUG org.springframework.web.servlet.handler.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/swagger-ui/5.32.0/]]
+2026-06-22 21:21:27.307 [http-nio-4142-exec-4] DEBUG org.springframework.web.servlet.handler.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/swagger-ui/5.32.0/]]
+2026-06-22 21:21:27.323 [http-nio-4142-exec-3] DEBUG org.springframework.web.servlet.handler.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/swagger-ui/5.32.0/]]
+2026-06-22 21:21:27.322 [http-nio-4142-exec-2] DEBUG org.springframework.web.servlet.handler.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/swagger-ui/5.32.0/]]
+2026-06-22 21:21:27.323 [http-nio-4142-exec-6] DEBUG org.springframework.web.servlet.DispatcherServlet - GET "/swagger-ui/swagger-initializer.js", parameters={}
+2026-06-22 21:21:27.324 [http-nio-4142-exec-6] DEBUG org.springframework.web.servlet.handler.SimpleUrlHandlerMapping - Mapped to ResourceHttpRequestHandler [classpath [META-INF/resources/webjars/swagger-ui/5.32.0/]]
+2026-06-22 21:21:27.336 [http-nio-4142-exec-2] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 200 OK
+2026-06-22 21:21:27.344 [http-nio-4142-exec-5] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 200 OK
+2026-06-22 21:21:27.344 [http-nio-4142-exec-3] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 200 OK
+2026-06-22 21:21:27.376 [http-nio-4142-exec-4] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 200 OK
+2026-06-22 21:21:27.387 [http-nio-4142-exec-6] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 200 OK
+2026-06-22 21:21:27.501 [http-nio-4142-exec-7] DEBUG org.springframework.web.servlet.DispatcherServlet - GET "/v3/api-docs/swagger-config", parameters={}
+2026-06-22 21:21:27.502 [http-nio-4142-exec-7] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping - Mapped to org.springdoc.webmvc.ui.SwaggerConfigResource#openapiJson(HttpServletRequest)
+2026-06-22 21:21:27.523 [http-nio-4142-exec-7] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor - Using 'application/json', given [*/*] and supported [application/json]
+2026-06-22 21:21:27.564 [http-nio-4142-exec-7] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor - Writing [{configUrl=/v3/api-docs/swagger-config, oauth2RedirectUrl=http://localhost:4142/swagger-ui/oauth2-re (truncated)...]
+2026-06-22 21:21:27.580 [http-nio-4142-exec-7] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 200 OK
+2026-06-22 21:21:27.604 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.DispatcherServlet - GET "/v3/api-docs", parameters={}
+2026-06-22 21:21:27.605 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping - Mapped to org.springdoc.webmvc.api.OpenApiWebMvcResource#openapiJson(HttpServletRequest, String, Locale)
+2026-06-22 21:21:28.582 [http-nio-4142-exec-8] INFO  org.springdoc.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 953 ms
+2026-06-22 21:21:28.667 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor - Using 'application/json', given [application/json, */*] and supported [application/json]
+2026-06-22 21:21:28.677 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor - Writing [{123, 34, 111, 112, 101, 110, 97, 112, 105, 34, 58, 34, 51, 46, 49, 46, 48, 34, 44, 34, 105, 110, 10 (truncated)...]
+2026-06-22 21:21:28.678 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 200 OK
+2026-06-22 21:22:10.060 [http-nio-4142-exec-10] DEBUG org.springframework.web.servlet.DispatcherServlet - POST "/auth/login", parameters={}
+2026-06-22 21:22:10.060 [http-nio-4142-exec-10] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping - Mapped to com.example.simplyfly.controller.AuthController#login(LoginRequest)
+2026-06-22 21:22:10.077 [http-nio-4142-exec-10] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [com.example.simplyfly.dto.request.LoginRequest@47da48cc]
+2026-06-22 21:22:10.276 [http-nio-4142-exec-10] DEBUG org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver - Using @ExceptionHandler com.example.simplyfly.exception.GlobalExceptionHandler#handleAll(Exception)
+2026-06-22 21:22:10.276 [http-nio-4142-exec-10] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-06-22 21:22:10.276 [http-nio-4142-exec-10] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Writing [{time=2026-06-22T21:22:10.276948300, message=Query did not return a unique result: 2 results were re (truncated)...]
+2026-06-22 21:22:10.276 [http-nio-4142-exec-10] WARN  org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver - Resolved [org.springframework.dao.IncorrectResultSizeDataAccessException: Query did not return a unique result: 2 results were returned]
+2026-06-22 21:22:10.276 [http-nio-4142-exec-10] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 500 INTERNAL_SERVER_ERROR
+2026-06-22 21:24:52.577 [http-nio-4142-exec-3] DEBUG org.springframework.web.servlet.DispatcherServlet - POST "/auth/login", parameters={}
+2026-06-22 21:24:52.580 [http-nio-4142-exec-3] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping - Mapped to com.example.simplyfly.controller.AuthController#login(LoginRequest)
+2026-06-22 21:24:52.583 [http-nio-4142-exec-3] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [com.example.simplyfly.dto.request.LoginRequest@6920edae]
+2026-06-22 21:24:52.887 [http-nio-4142-exec-3] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-06-22 21:24:52.889 [http-nio-4142-exec-3] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Writing [{username=admin, token=eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiVVNFUiIsInN1YiI6ImFkbWluIiwiaWF0IjoxNzgyMTQz (truncated)...]
+2026-06-22 21:24:52.892 [http-nio-4142-exec-3] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 200 OK
+2026-06-22 21:27:52.554 [http-nio-4142-exec-6] DEBUG org.springframework.web.servlet.DispatcherServlet - POST "/auth/login", parameters={}
+2026-06-22 21:27:52.554 [http-nio-4142-exec-6] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping - Mapped to com.example.simplyfly.controller.AuthController#login(LoginRequest)
+2026-06-22 21:27:52.554 [http-nio-4142-exec-6] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [com.example.simplyfly.dto.request.LoginRequest@69697328]
+2026-06-22 21:27:52.786 [http-nio-4142-exec-6] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-06-22 21:27:52.786 [http-nio-4142-exec-6] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Writing [{username=admin, token=eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoiQURNSU4iLCJzdWIiOiJhZG1pbiIsImlhdCI6MTc4MjE0 (truncated)...]
+2026-06-22 21:27:52.786 [http-nio-4142-exec-6] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 200 OK
+2026-06-22 21:32:32.701 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.DispatcherServlet - POST "/flights", parameters={}
+2026-06-22 21:32:32.701 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping - Mapped to com.example.simplyfly.controller.FlightController#add(Flight, Authentication)
+2026-06-22 21:32:32.707 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [com.example.simplyfly.model.Flight@771e9441]
+2026-06-22 21:32:32.842 [http-nio-4142-exec-8] WARN  org.hibernate.engine.jdbc.spi.SqlExceptionHelper - SQL Error: 1452, SQLState: 23000
+2026-06-22 21:32:32.842 [http-nio-4142-exec-8] ERROR org.hibernate.engine.jdbc.spi.SqlExceptionHelper - Cannot add or update a child row: a foreign key constraint fails (`simplyfly`.`flights`, CONSTRAINT `FKggm6k4h1glfes1nsg0wesanvy` FOREIGN KEY (`route_id`) REFERENCES `routes` (`route_id`))
+2026-06-22 21:32:32.855 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver - Using @ExceptionHandler com.example.simplyfly.exception.GlobalExceptionHandler#handleAll(Exception)
+2026-06-22 21:32:32.858 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-06-22 21:32:32.858 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Writing [{time=2026-06-22T21:32:32.858424900, message=could not execute statement [Cannot add or update a chi (truncated)...]
+2026-06-22 21:32:32.858 [http-nio-4142-exec-8] WARN  org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver - Resolved [org.springframework.dao.DataIntegrityViolationException: could not execute statement [Cannot add or update a child row: a foreign key constraint fails (`simplyfly`.`flights`, CONSTRAINT `FKggm6k4h1glfes1nsg0wesanvy` FOREIGN KEY (`route_id`) REFERENCES `routes` (`route_id`))] [insert into flights (arrival_time,business_fare,departure_time,economy_fare,first_class_fare,flight_name,flight_number,number_of_seats,owner_id,premium_fare,route_id) values (?,?,?,?,?,?,?,?,?,?,?)]; SQL [insert into flights (arrival_time,business_fare,departure_time,economy_fare,first_class_fare,flight_name,flight_number,number_of_seats,owner_id,premium_fare,route_id) values (?,?,?,?,?,?,?,?,?,?,?)]; constraint [null]]
+2026-06-22 21:32:32.858 [http-nio-4142-exec-8] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 500 INTERNAL_SERVER_ERROR
+2026-06-22 21:37:20.446 [http-nio-4142-exec-10] DEBUG org.springframework.web.servlet.DispatcherServlet - POST "/routes", parameters={}
+2026-06-22 21:37:20.446 [http-nio-4142-exec-10] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping - Mapped to com.example.simplyfly.controller.RouteController#add(Route)
+2026-06-22 21:37:20.449 [http-nio-4142-exec-10] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [com.example.simplyfly.model.Route@49ec448c]
+2026-06-22 21:37:20.504 [http-nio-4142-exec-10] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-06-22 21:37:20.504 [http-nio-4142-exec-10] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Writing [com.example.simplyfly.model.Route@49ec448c]
+2026-06-22 21:37:20.506 [http-nio-4142-exec-10] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 201 CREATED
+2026-06-22 21:38:57.165 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.DispatcherServlet - POST "/flights", parameters={}
+2026-06-22 21:38:57.165 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping - Mapped to com.example.simplyfly.controller.FlightController#add(Flight, Authentication)
+2026-06-22 21:38:57.168 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor - Read "application/json;charset=UTF-8" to [com.example.simplyfly.model.Flight@491dbd1]
+2026-06-22 21:38:57.178 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-06-22 21:38:57.190 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Writing [com.example.simplyfly.model.Flight@491dbd1]
+2026-06-22 21:38:57.191 [http-nio-4142-exec-1] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 201 CREATED
+2026-06-22 21:40:55.225 [http-nio-4142-exec-5] DEBUG org.springframework.web.servlet.DispatcherServlet - GET "/flights/2", parameters={}
+2026-06-22 21:40:55.232 [http-nio-4142-exec-5] DEBUG org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerMapping - Mapped to com.example.simplyfly.controller.FlightController#getById(int)
+2026-06-22 21:40:55.256 [http-nio-4142-exec-5] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Using 'application/json', given [*/*] and supported [application/json, application/*+json, application/yaml]
+2026-06-22 21:40:55.256 [http-nio-4142-exec-5] DEBUG org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor - Writing [com.example.simplyfly.model.Flight@22b69408]
+2026-06-22 21:40:55.256 [http-nio-4142-exec-5] DEBUG org.springframework.web.servlet.DispatcherServlet - Completed 200 OK
