@@ -1,0 +1,37 @@
+
+Backend Project Implementation:
+
+1. Create Spring Boot Project (maven) 
+2. Add following dependencies
+-> Spring Web
+-> Spring Data JPA
+-> mysql-connector(Mysql Driver)
+-> Spring Security
+-> Lombok
+-> Devtools
+-> Jwt 3 depencies
+-> swagger-ui (Open API)
+
+
+
+In project base create following packages:
+
+1. entity/model package
+2. repository / dao package
+3. service package
+4. controller package
+5. dto package
+6. config package
+7. exception package
+
+
+1. Create  entities/models  classes by analysing case study use-cases
+Inside entities classes use lombok annotations.
+2. Create Repositories (interfaces)
+3. Create Service interface as well as their implementation classes.
+
+ 
+ 
+
+
+

@@ -1,0 +1,531 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to right, #f3e8ff, #ffffff);
+}
+
+/* NAVBAR */
+.navbar-custom {
+  background: #4c1d95;
+  color: white;
+  padding: 15px;
+}
+
+/* HERO SECTION */
+.hero-section {
+  background-image:none;
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  color: white;
+  position: relative;
+}
+
+.hero-overlay {
+  background: rgba(0,0,0,0.5);
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+/* GLASS CARD */
+.glass-card {
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 30px;
+  color: white;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.2);
+}
+
+/* DASHBOARD CARD */
+.dashboard-card {
+  border-radius: 20px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.dashboard-card:hover {
+  transform: scale(1.05);
+}
+
+/* FLIGHT CARD */
+.flight-card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+/* TICKET STYLE */
+.ticket-card {
+  background: linear-gradient(to right,#4c1d95,#9333ea);
+  color: white;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+/* PAYMENT CARD */
+.payment-card {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+}
+
+.custom-navbar{
+  background:#4c1d95;
+}
+
+.dashboard-hero{
+  background: linear-gradient(to right,#f3e8ff,#ffffff);
+  padding:60px 0;
+}
+
+.hero-title{
+  font-size:50px;
+  font-weight:bold;
+}
+
+.search-box-container{
+  margin-top:-40px;
+}
+
+.search-home-card{
+  background:white;
+  padding:30px;
+  border-radius:20px;
+}
+
+.plane-image{
+  animation: fly 4s infinite alternate;
+}
+
+@keyframes fly{
+  from{
+    transform:translateX(0px);
+  }
+  to{
+    transform:translateX(30px);
+  }
+}
+
+.footer-section{
+  background:#1e0a3c;
+}
+
+.flight-result-card {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.flight-result-card:hover {
+  transform: translateY(-5px);
+}
+
+.flight-result-card h4 {
+  color: #4c1d95;
+  font-weight: bold;
+}
+
+.plane-image {
+  width: 100%;
+  max-width: 600px;
+  animation: flyPlane 4s ease-in-out infinite;
+}
+
+.search-home-card select,
+.search-home-card input {
+  height: 50px;
+  border-radius: 10px;
+}
+
+.search-home-card button {
+  height: 50px;
+}
+
+.rounded-circle {
+  width: 50px;
+  height: 50px;
+}
+
+.cute-profile-bg {
+  min-height: 100vh;
+  background: linear-gradient(
+    to right,
+    #f3e8ff,
+    #ffffff
+  );
+}
+
+.cute-profile-card {
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+}
+
+.booking-card {
+  background: white;
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.08);
+}
+
+.wallet-bg {
+  min-height: 100vh;
+  background: linear-gradient(
+    to right,
+    #f3e8ff,
+    #ffffff
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wallet-card {
+  width: 400px;
+  background: white;
+  padding: 40px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+}
+.booking-page {
+  min-height: 100vh;
+  background: linear-gradient(
+    to right,
+    #faf5ff,
+    #ffffff
+  );
+}
+
+.booking-card {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.booking-card:hover {
+  transform: translateY(-4px);
+}
+
+.tickets-page {
+  min-height: 100vh;
+  background: linear-gradient(
+    to right,
+    #f5eeff,
+    #ffffff
+  );
+}
+
+.ticket-pass {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.08);
+  border-left: 8px solid #4c1d95;
+}
+
+.ticket-status-section {
+  border-left: 2px dashed #ccc;
+}
+
+.ticket-status {
+  font-weight: bold;
+  color: #4c1d95;
+}
+
+.barcode-box {
+  margin-top: 20px;
+  font-size: 20px;
+  letter-spacing: 3px;
+}
+.booking-bg {
+  min-height: 100vh;
+  background: linear-gradient(
+    to right,
+    #f5eeff,
+    #ffffff
+  );
+}
+
+.booking-card {
+  background: white;
+  max-width: 700px;
+  margin: auto;
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+}
+
+.passenger-box {
+  background: #faf7ff;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.booking-top-bar {
+  position: absolute;
+  top: 30px;
+  right: 40px;
+}
+
+.booking-bg {
+  min-height: 100vh;
+  background: linear-gradient(
+    to right,
+    #f5eeff,
+    #ffffff
+  );
+}
+
+.booking-card {
+  background: white;
+  max-width: 750px;
+  margin: auto;
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+}
+
+.passenger-box {
+  background: #faf7ff;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.booking-top-bar {
+  position: absolute;
+  top: 30px;
+  right: 40px;
+}
+
+.seat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.seat-btn {
+  border: none;
+  background: #f0e6ff;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.selected-seat {
+  background: #4c1d95;
+  color: white;
+}
+
+.booked-seat {
+  background: #dcdcdc;
+  cursor: not-allowed;
+}
+
+.plane-seat-layout {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+  margin-top: 20px;
+  justify-content: center;
+}
+
+.seat {
+  width: 50px;
+  height: 50px;
+  border: none;
+  border-radius: 12px;
+}
+
+.available-seat {
+  background: #a7f3d0;
+}
+
+.booked-seat {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.passenger-box {
+  background: #faf7ff;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.professional-booking-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.professional-booking-card:hover {
+  transform: translateY(-5px);
+}
+
+.flight-line {
+  color: #4c1d95;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.status-badge {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.pending-badge {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.confirmed-badge {
+  background: #d4edda;
+  color: #155724;
+}
+
+.cancelled-badge {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.payment-bg {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(
+    to right,
+    #f5eeff,
+    white
+  );
+}
+
+.payment-card {
+  width: 450px;
+  background: white;
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.1);
+}
+
+.payment-summary {
+  background: #faf7ff;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+.plane-layout {
+  text-align: center;
+  background: #faf7ff;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.plane-front {
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.seat-layout {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 12px;
+  justify-content: center;
+}
+
+.flight-seat {
+  width: 50px;
+  height: 50px;
+  border: none;
+  border-radius: 10px;
+}
+
+.available-seat {
+  background: #a7f3d0;
+}
+
+.booked-seat {
+  background: #4c1d95;
+  color: white;
+}
+
+.aisle-gap {
+  width: 20px;
+}
+
+.legend-box {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  margin-right: 8px;
+}
+
+.available {
+  background: #a7f3d0;
+}
+
+.booked {
+  background: #4c1d95;
+}
+
+.gpay-bg {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right,#f5eeff,#ffffff);
+}
+
+.gpay-card {
+  width: 400px;
+  background: white;
+  padding: 40px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+}
+
+.success-circle {
+  width: 80px;
+  height: 80px;
+  background: #28a745;
+  color: white;
+  font-size: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  animation: pop 0.6s ease;
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

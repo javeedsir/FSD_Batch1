@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+}
+
+.home-page {
+  font-family: "Poppins", sans-serif;
+}
+
+.hero-section {
+  min-height: 100vh;
+  background-image:
+    linear-gradient(rgba(5, 20, 45, 0.65), rgba(5, 20, 45, 0.75)),
+    url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlOxqmgqGk9MNCB9hD9oavCYLlmfIGRJdGYtnHl7cZGu3PpxKa6JpE_CHx&s=10");
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+.hero-overlay {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 850px;
+  padding: 50px 40px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.12);
+  
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.hero-badge {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.18);
+  font-size: 15px;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+}
+
+.hero-title {
+  font-size: 70px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.hero-subtitle {
+  max-width: 650px;
+  margin: 0 auto;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #e8f1ff;
+}
+
+.hero-buttons {
+  margin-top: 35px;
+}
+
+.btn-register,
+.btn-login {
+  display: inline-block;
+  text-decoration: none;
+  padding: 14px 34px;
+  margin: 10px;
+  border-radius: 30px;
+  font-size: 17px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn-register {
+  background: white;
+  color: #0b3d91;
+}
+
+.btn-register:hover {
+  background: #eaf2ff;
+  transform: translateY(-4px);
+}
+
+.btn-login {
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+  color: white;
+}
+
+.btn-login:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 198, 255, 0.4);
+}
+
+.hero-stats {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  flex-wrap: wrap;
+}
+
+.hero-stats div {
+  min-width: 130px;
+  padding: 18px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.hero-stats h3 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.hero-stats p {
+  margin: 0;
+  color: #dbeafe;
+}
+
+@media (max-width: 768px) {
+  .hero-content {
+    padding: 35px 22px;
+  }
+
+  .hero-title {
+    font-size: 45px;
+  }
+
+  .hero-subtitle {
+    font-size: 17px;
+  }
+
+  .btn-register,
+  .btn-login {
+    width: 80%;
+  }
+}
