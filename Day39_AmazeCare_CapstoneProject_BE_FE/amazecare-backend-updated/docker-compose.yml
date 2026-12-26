@@ -1,0 +1,39 @@
+version: "3.8"
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: amazecare-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: archana
+      MYSQL_DATABASE: hospitaldb
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql
+
+  backend:
+    build: .
+    container_name: amazecare-backend
+    restart: unless-stopped
+    depends_on:
+      - mysql
+    environment:
+      DB_HOST: mysql
+      DB_PORT: 3306
+      DB_NAME: hospitaldb
+      DB_USERNAME: root
+      DB_PASSWORD: archana
+      FRONTEND_URL: http://localhost:5173
+      CORS_ALLOWED_ORIGINS: http://localhost:5173,http://localhost:3000
+      # Uncomment and fill these in if you want OAuth/email to work in the container too:
+      # GOOGLE_CLIENT_ID: your-client-id
+      # GOOGLE_CLIENT_SECRET: your-client-secret
+      # MAIL_USERNAME: your-email@gmail.com
+      # MAIL_PASSWORD: your-app-password
+    ports:
+      - "8080:8080"
+
+volumes:
+  mysql-data:
