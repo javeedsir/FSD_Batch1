@@ -1,0 +1,93 @@
+.profile-container{
+
+    max-width:1000px;
+
+    margin:auto;
+
+    padding:30px;
+
+}
+
+.profile-card{
+
+    background:#fff;
+
+    border-radius:15px;
+
+    padding:35px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+}
+
+.profile-header{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:25px;
+
+    margin-bottom:35px;
+
+    border-bottom:1px solid #eee;
+
+    padding-bottom:20px;
+
+}
+
+.profile-avatar{
+
+    font-size:90px;
+
+    color:#3b82f6;
+
+}
+
+.profile-header h2{
+
+    margin:0;
+
+    font-weight:700;
+
+}
+
+.profile-header p{
+
+    color:gray;
+
+    margin-top:5px;
+
+}
+
+.profile-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+}
+
+.profile-grid label{
+
+    display:block;
+
+    color:#6c757d;
+
+    font-weight:600;
+
+    margin-bottom:5px;
+
+}
+
+.profile-grid p{
+
+    margin:0;
+
+    font-size:17px;
+
+    font-weight:500;
+
+}

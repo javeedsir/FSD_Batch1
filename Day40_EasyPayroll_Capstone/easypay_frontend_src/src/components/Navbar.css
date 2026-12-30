@@ -1,0 +1,61 @@
+.top-navbar{
+
+    height:70px;
+
+    background:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 30px;
+
+    box-shadow:0 3px 12px rgba(0,0,0,.05);
+
+}
+
+.user-info{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.logout-btn{
+
+    background-color:#DC3545;
+
+    color:#fff;
+
+    border:none;
+
+    padding:8px 16px;
+
+    border-radius:8px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+.logout-btn:hover{
+
+    background-color:#BB2D3B;
+
+}
+
+.logout-btn:focus{
+
+    outline:none;
+
+    box-shadow:none;
+
+}

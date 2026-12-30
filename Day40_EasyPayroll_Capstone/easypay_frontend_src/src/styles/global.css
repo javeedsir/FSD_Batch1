@@ -1,0 +1,67 @@
+:root{
+
+    --primary:#2563EB;
+
+    --primary-hover:#1D4ED8;
+
+    --secondary:#1E293B;
+
+    --background:#F8FAFC;
+
+    --white:#FFFFFF;
+
+    --success:#22C55E;
+
+    --warning:#F59E0B;
+
+    --danger:#EF4444;
+
+    --text:#0F172A;
+
+    --text-light:#64748B;
+
+    --border:#E2E8F0;
+
+}
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+body{
+
+    background:var(--background);
+
+    color:var(--text);
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+.page-title{
+
+    font-size:28px;
+
+    font-weight:600;
+
+}
+
+.section-title{
+
+    font-size:22px;
+
+    font-weight:500;
+
+}
