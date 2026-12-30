@@ -1,0 +1,105 @@
+.borrow-container{
+    max-width:1200px;
+    margin:40px auto;
+    padding:30px;
+    background:#fdf6e3;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+}
+
+.borrow-container h2{
+    text-align:center;
+    color:#4b2e2e;
+    margin-bottom:25px;
+}
+
+.borrow-search{
+    width:100%;
+    padding:12px;
+    margin-bottom:20px;
+    border:1px solid #8b6f47;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.borrow-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.borrow-table th{
+    background:#4b2e2e;
+    color:white;
+    padding:12px;
+}
+
+.borrow-table td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+    text-align:center;
+}
+
+.borrow-table tr:hover{
+    background:#f8f1dc;
+}
+
+.status{
+    padding:6px 12px;
+    border-radius:20px;
+    color:white;
+    font-size:14px;
+    font-weight:bold;
+}
+
+.borrowed{
+    background:#2e7d32;
+}
+
+.returned{
+    background:#1565c0;
+}
+
+.overdue{
+    background:#c62828;
+}
+
+.no-data{
+    padding:20px;
+    color:#888;
+}
+
+.filter-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.status-filter{
+    padding:10px 14px;
+    border-radius:8px;
+    border:1px solid #8b6f47;
+    font-size:15px;
+    cursor:pointer;
+}
+
+.record-count{
+    font-weight:bold;
+    color:#4b2e2e;
+}
+
+@media(max-width:768px){
+
+    .filter-row{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .borrow-table{
+        display:block;
+        overflow-x:auto;
+    }
+
+}

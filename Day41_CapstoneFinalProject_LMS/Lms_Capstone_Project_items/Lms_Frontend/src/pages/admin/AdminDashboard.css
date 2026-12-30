@@ -1,0 +1,48 @@
+.admin-dashboard{
+    padding:30px;
+}
+
+.admin-dashboard h2{
+    margin-bottom:30px;
+    color:#4b2e19;
+}
+
+.dashboard-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.dashboard-card{
+
+    background:#fff;
+    border-radius:12px;
+    padding:25px;
+
+    text-align:center;
+
+    box-shadow:0 4px 10px rgba(0,0,0,.12);
+
+    transition:.3s;
+}
+
+.dashboard-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+.dashboard-card h3{
+
+    font-size:38px;
+    color:#6d4c41;
+
+}
+
+.dashboard-card p{
+
+    margin-top:10px;
+    color:#666;
+    font-size:18px;
+
+}

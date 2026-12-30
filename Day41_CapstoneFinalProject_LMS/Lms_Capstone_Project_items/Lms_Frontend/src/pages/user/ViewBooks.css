@@ -1,0 +1,167 @@
+.books-page {
+    padding: 40px;
+}
+
+
+.books-page h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+.book-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 25px;
+
+}
+
+
+
+.book-card {
+
+    background: #f5ecd7;
+
+    border-radius: 15px;
+
+    padding: 25px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+
+    transition: transform 0.3s ease;
+
+}
+
+
+
+.book-card:hover {
+
+    transform: translateY(-5px);
+
+}
+
+
+
+.book-card h2 {
+
+    margin-bottom: 15px;
+
+    color: #4b2e14;
+
+}
+
+
+
+.book-card p {
+
+    margin: 8px 0;
+
+    color: #5c4033;
+
+}
+
+.book-buttons{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:20px;
+
+}
+
+.book-buttons button{
+
+    border:none;
+
+    padding:10px 16px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+}
+
+.details-btn{
+
+    background:#8d6e63;
+
+    color:white;
+
+}
+
+.borrow-btn{
+
+    background:#2e7d32;
+
+    color:white;
+
+}
+
+.book-buttons button:hover{
+
+    opacity:0.9;
+
+}
+
+.no-books-found{
+    width:100%;
+    text-align:center;
+    padding:60px 20px;
+    color:#5c4033;
+}
+
+.no-books-found h2{
+    font-size:30px;
+    margin-bottom:10px;
+}
+
+.no-books-found p{
+    color:#777;
+}
+
+
+.books-search{
+    width:420px;
+    height:48px;
+    border:2px solid #C9A227;
+    overflow: hidden;
+    background:#f5ecd7;
+    display:flex;
+    margin: 30px 0 40px;
+    align-items: center;
+    border-radius: 40px;
+    justify-content: center;
+}
+
+.books-search input{
+    font-size: 16px;
+    padding:12px 18px;
+    height:100%;
+    width:100%;
+    border: 1px solid #C9A227;
+    outline: none;
+    background: transparent;
+    text-transform: none;
+    color:#2e1f1a;
+}
+
+.books-search input::placeholder{
+    color: #7a5c46;
+    font-style: italic;
+}
+.search-form label{
+    font-size: 2.5rem;
+    padding:0 18px;
+    color:#5C4033;
+    cursor: pointer;
+}
+ .search-form label:hover{
+    color:#c9a227;
+    transition: 0.3s ease;
+}

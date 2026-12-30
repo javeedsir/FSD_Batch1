@@ -1,0 +1,79 @@
+.book-card {
+    width:280px;
+    padding: 25px;
+    border: 2px solid #c9a277;
+    border-radius: 18px;
+    text-align: center;
+    background: #f5ecd7;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.18);
+    transition: all .35s ease;
+}
+
+.book-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+.book-card img {
+    width: 170px;
+    height: 250px;
+    object-fit: cover;
+    margin: auto;
+    border-radius: 10px;
+    border: 3px solid #5c4033;
+    transition: .35s;
+}
+
+.book-card:hover img{
+    transform:scale(1.05);
+}
+
+.book-card h3{
+    margin-top: 20px;
+    color: #5c4033;
+    font-size: 2rem;
+} 
+
+.book-card p {
+    margin: 18px 0;
+    font-size: 1rem;
+    color: #6d5846;
+    line-height: 1.6;
+}
+
+.book-card button{
+    background: #c9a227;
+    color: #2e1f1a;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.book-card button:hover{
+    background: #5c4033;
+    color: #f5ecd7;
+}
+
+.book-buttons{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    margin-top:15px;
+}
+
+.details-btn{
+    background:#2f5d50;
+    color:white;
+    text-decoration:none;
+    padding:10px;
+    border-radius:6px;
+    text-align:center;
+    transition:.3s;
+}
+
+.details-btn:hover{
+    background:#23463c;
+}

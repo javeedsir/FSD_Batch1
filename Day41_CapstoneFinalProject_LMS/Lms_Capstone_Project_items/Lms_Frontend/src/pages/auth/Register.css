@@ -1,0 +1,91 @@
+.register-container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgba(30,20,15,.72), rgba(30,20,15,.72) url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=1600"));
+    background-size: cover;
+    background-position: center;
+    padding: 40px;
+}
+
+.register-form{
+    width: 450px;
+    background: #f5ecd7;
+    border: 2px solid #c9a227;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10 35px rgba(0,0,0,0.25);
+}
+
+.register-form h2{
+    text-align: center;
+    margin-bottom: 10px;
+    color: #5c4033;
+    font-size: 3rem;
+}
+
+.register-quote{
+    text-align: center;
+    color: #6d5846;
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.register-form input {
+    width: 100%;
+    padding: 15px;
+    margin: 12px 0;
+    border: 2px solid #c9a227;
+    border-radius: 12px;
+    background: #fff9ee;
+    font-size: 1rem;
+}
+.register-form input:focus{
+    outline: none;
+    border-color: #5c4033;
+    box-shadow: 0 0 10px rgba(201,162,39,.4);
+}
+
+.register-form button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 15px;
+    background: #c9a227;
+    color: #2e1f1a;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.register-form button:hover {
+    background: #5c4033;
+    color: #f5ecd7;
+    transform: translateY(-3px);
+}
+
+.register-form p {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.register-form a{
+    color: #8b6914;
+    font-weight: bold;
+}
+
+.register-form a:hover{
+    color: #1f4d3a;
+}
+
+.register-form::before{
+    content: "\2728";
+    display: block;
+    text-align: center;
+    font-size: 2rem;
+    color: #69a227;
+    margin-bottom: 10px;
+}

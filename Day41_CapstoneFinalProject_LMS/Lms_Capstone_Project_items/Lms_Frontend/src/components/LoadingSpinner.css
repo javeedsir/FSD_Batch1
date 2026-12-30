@@ -1,0 +1,29 @@
+.loading-container{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    min-height:300px;
+}
+
+.spinner{
+    width:50px;
+    height:50px;
+    border:5px solid #ddd;
+    border-top:5px solid #2f5d50;
+    border-radius:50%;
+    animation:spin 0.8s linear infinite;
+    margin-bottom:15px;
+}
+
+.loading-container p{
+    color:#2f5d50;
+    font-weight:600;
+    font-size:18px;
+}
+
+@keyframes spin{
+    100%{
+        transform:rotate(360deg);
+    }
+}

@@ -1,0 +1,64 @@
+.borrow-history{
+
+    padding:40px;
+}
+
+.borrow-history h1{
+
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.borrow-history table{
+
+    width:100%;
+    border-collapse:collapse;
+}
+
+.borrow-history th,
+.borrow-history td{
+
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+}
+
+.borrow-history th{
+
+    background:#5C4033;
+    color:white;
+}
+
+.borrow-history tr:nth-child(even){
+
+    background:#f5f5f5;
+}
+
+.return-btn{
+
+    padding:8px 16px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    background:#2e7d32;
+    color:white;
+}
+
+.return-btn:hover{
+
+    background:#1b5e20;
+}
+
+.empty-state{
+    text-align:center;
+    padding:60px 20px;
+    color:#5c4033;
+}
+
+.empty-state h2{
+    margin-bottom:10px;
+}
+
+.empty-state p{
+    color:#777;
+}

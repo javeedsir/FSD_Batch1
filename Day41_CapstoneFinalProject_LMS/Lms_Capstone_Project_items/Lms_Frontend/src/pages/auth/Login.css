@@ -1,0 +1,96 @@
+.login-container{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgba(30,20,15,.72), rgba(30,20,15,.72)), url("https://images.unsplash.com/photo-1507842217343-583bb7270b66");
+    background-size: cover;
+    background-position: center;
+    padding: 40px;
+}
+
+.login-form{
+    width: 430px;
+    background: #F5ecd7;
+    border: 2px solid #c9a227;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+}
+
+.login-form h2{
+    text-align: center;
+    font-size: 3rem;
+    color: #5c4033;
+    margin-bottom: 10px;
+}
+
+.login-form input{
+    width: 100%;
+    padding: 15px 18px;
+    margin: 15px 0;
+    font-size: 1rem;
+    border: 2px solid #c9a227;
+    border-radius: 12px;
+    background: #fff9ee;
+    color: #2e1f1a;
+    transition: .3s;
+}
+
+.login-form input:focus{
+    outline: none;
+    border-color: #5c4033;
+    box-shadow: 0 0 12px rgba(201,162,39,.4);
+}
+
+.login-form button{
+    width: 100%;
+    margin-top: 20px;
+    padding: 15px;
+    border: none;
+    border-radius: 40px;
+    background: #c9a227;
+    color: #2e1f1a;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-form button :hover{
+    background: #5c4033;
+    color: #F5ecd7;
+    transform: translateY(-3px);
+}
+
+.login-form p {
+    text-align: center;
+    margin-top: 25px;
+    color: #5c4033;
+}
+
+.login-form a {
+    color: #8b6914;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.login-form a:hover{
+    color: #1f4d3a;
+}
+
+.login-form::before{
+    content: "\2728";
+    display: block;
+    text-align: center;
+    font-size: 2rem;
+    color: #c9a227;
+    margin-bottom: 10px;
+}
+
+.library-quote{
+    text-align: center;
+    color: #6d5846;
+    margin-bottom: 30px;
+    font-style: italic;
+}

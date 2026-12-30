@@ -1,0 +1,78 @@
+.profile-page{
+    min-height:100vh;
+    background:#F5ECD7;
+    padding:70px 8%;
+    text-align:center;
+}
+
+.profile-page h1{
+    font-size:3.5rem;
+    color:#5C4033;
+}
+
+.profile-subtitle{
+    color:#6D5846;
+    font-style:italic;
+    margin:15px 0 50px;
+}
+
+.member-card{
+    max-width:650px;
+    margin:auto;
+    background:#FFF9EE;
+    border:2px solid #C9A227;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.profile-avatar{
+    width:120px;
+    height:120px;
+    margin:auto;
+    border-radius:50%;
+    background:#5C4033;
+    color:#F5ECD7;
+    font-size:4rem;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.member-card h2{
+    margin-top:20px;
+    color:#5C4033;
+}
+
+.member-stats{
+    display:flex;
+    justify-content:space-around;
+    margin:40px 0;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.member-stats h3{
+    color:#C9A227;
+    font-size:2rem;
+}
+
+.member-stats span{
+    color:#6D5846;
+}
+
+.member-card button{
+    background:#C9A227;
+    color:#2E1F1A;
+    border:none;
+    padding:14px 35px;
+    border-radius:30px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.member-card button:hover{
+    background:#5C4033;
+    color:#F5ECD7;
+}
